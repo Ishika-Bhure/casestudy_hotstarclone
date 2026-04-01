@@ -1,4 +1,4 @@
-[
+const moviesData = [
   {
     "id": 1,
     "title": "Avenger: Endgame",
@@ -71,4 +71,4 @@
     "category": "Popular",
     "trailer": "https://www.youtube.com/embed/x7Krla_UxRg"
   }
-]
+];

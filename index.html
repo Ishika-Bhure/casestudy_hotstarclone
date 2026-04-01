@@ -1,13 +1,55 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>hotstar-clone</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotstar Clone</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="./css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Include Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="flex items-center justify-between">
+      <a href="index.html" class="navbar-brand text-gradient">HOTSTAR</a>
+      <div class="flex items-center gap-6">
+        <button class="btn-subscribe">SUBSCRIBE</button>
+        <div class="avatar"></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="flex flex-col gap-6 w-full" style="padding: 0 1rem; width: 100%;">
+      <a href="#" class="nav-item"><i class="fa-regular fa-user"></i> <span>My Space</span></a>
+      <a href="search.html" class="nav-item"><i class="fa-solid fa-magnifying-glass"></i> <span>Search</span></a>
+      <a href="index.html" class="nav-item" style="color: white;"><i class="fa-solid fa-house"></i> <span>Home</span></a>
+      <a href="#" class="nav-item"><i class="fa-solid fa-tv"></i> <span>TV</span></a>
+      <a href="#" class="nav-item"><i class="fa-solid fa-film"></i> <span>Movies</span></a>
+      <a href="#" class="nav-item"><i class="fa-regular fa-futbol"></i> <span>Sports</span></a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    
+    <!-- Banner Section -->
+    <div id="banner-section"></div>
+
+    <!-- Rows Section -->
+    <div id="rows-section" style="margin-top: -120px; position: relative; z-index: 20;">
+      <!-- Dynamically populated by JS -->
+    </div>
+
+  </main>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/components.js"></script>
+  <script src="./js/home.js"></script>
+</body>
 </html>
